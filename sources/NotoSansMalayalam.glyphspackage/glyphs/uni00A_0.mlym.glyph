@@ -1,0 +1,33 @@
+{
+category = Separator;
+glyphname = uni00A0.mlym;
+layers = (
+{
+layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+width = 309;
+},
+{
+layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+width = 309;
+},
+{
+layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+width = 221;
+},
+{
+layerId = UUID0;
+width = 221;
+},
+{
+layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
+width = 309;
+},
+{
+layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
+width = 221;
+}
+);
+script = malayalam;
+subCategory = Space;
+unicode = 160;
+}

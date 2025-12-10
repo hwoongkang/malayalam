@@ -1,0 +1,98 @@
+{
+category = Letter;
+glyphname = rapostaltmlym;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = (140,546);
+}
+);
+layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+shapes = (
+{
+ref = rapostmlym;
+}
+);
+width = 281;
+},
+{
+anchors = (
+{
+name = top;
+pos = (162,554);
+}
+);
+layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+shapes = (
+{
+ref = rapostmlym;
+}
+);
+width = 325;
+},
+{
+anchors = (
+{
+name = top;
+pos = (139,554);
+}
+);
+layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+shapes = (
+{
+ref = rapostmlym;
+}
+);
+width = 279;
+},
+{
+anchors = (
+{
+name = top;
+pos = (123,546);
+}
+);
+layerId = UUID0;
+shapes = (
+{
+ref = rapostmlym;
+}
+);
+width = 247;
+},
+{
+anchors = (
+{
+name = top;
+pos = (190,569);
+}
+);
+layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
+shapes = (
+{
+ref = rapostmlym;
+}
+);
+width = 380;
+},
+{
+anchors = (
+{
+name = top;
+pos = (173,569);
+}
+);
+layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
+shapes = (
+{
+ref = rapostmlym;
+}
+);
+width = 346;
+}
+);
+script = malayalam;
+subCategory = Spacing;
+}

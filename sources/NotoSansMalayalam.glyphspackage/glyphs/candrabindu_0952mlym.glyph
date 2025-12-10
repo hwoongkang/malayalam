@@ -1,0 +1,79 @@
+{
+category = Mark;
+glyphname = candrabindu_0952mlym;
+layers = (
+{
+layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+shapes = (
+{
+ref = candrabindumlym;
+},
+{
+ref = uni0952;
+}
+);
+width = 0;
+},
+{
+layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+shapes = (
+{
+ref = candrabindumlym;
+},
+{
+ref = uni0952;
+}
+);
+width = 0;
+},
+{
+layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+shapes = (
+{
+ref = candrabindumlym;
+},
+{
+ref = uni0952;
+}
+);
+width = 0;
+},
+{
+layerId = UUID0;
+shapes = (
+{
+ref = candrabindumlym;
+},
+{
+ref = uni0952;
+}
+);
+width = 0;
+},
+{
+layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
+shapes = (
+{
+ref = candrabindumlym;
+},
+{
+ref = uni0952;
+}
+);
+width = 0;
+},
+{
+layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
+shapes = (
+{
+ref = candrabindumlym;
+},
+{
+ref = uni0952;
+}
+);
+width = 0;
+}
+);
+script = malayalam;
+}

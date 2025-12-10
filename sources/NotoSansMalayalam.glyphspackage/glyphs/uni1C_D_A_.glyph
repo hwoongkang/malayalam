@@ -1,0 +1,189 @@
+{
+category = Mark;
+glyphname = uni1CDA;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (-278,528);
+}
+);
+layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-348,653,l),
+(-322,653,l),
+(-322,864,l),
+(-348,864,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(-235,653,l),
+(-209,653,l),
+(-209,864,l),
+(-235,864,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (-279,528);
+}
+);
+layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-377,653,l),
+(-309,653,l),
+(-309,864,l),
+(-377,864,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(-247,653,l),
+(-179,653,l),
+(-179,864,l),
+(-247,864,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (-279,528);
+}
+);
+layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-373,653,l),
+(-309,653,l),
+(-309,864,l),
+(-373,864,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(-249,653,l),
+(-185,653,l),
+(-185,864,l),
+(-249,864,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (-279,528);
+}
+);
+layerId = UUID0;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-338,653,l),
+(-312,653,l),
+(-312,864,l),
+(-338,864,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(-245,653,l),
+(-219,653,l),
+(-219,864,l),
+(-245,864,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (-278,508);
+}
+);
+layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-406,648,l),
+(-302,648,l),
+(-302,864,l),
+(-406,864,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(-253,648,l),
+(-149,648,l),
+(-149,864,l),
+(-253,864,l)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (-279,508);
+}
+);
+layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-388,648,l),
+(-300,648,l),
+(-300,864,l),
+(-388,864,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(-257,648,l),
+(-169,648,l),
+(-169,864,l),
+(-257,864,l)
+);
+}
+);
+width = 0;
+}
+);
+script = malayalam;
+subCategory = Other;
+unicode = 7386;
+}

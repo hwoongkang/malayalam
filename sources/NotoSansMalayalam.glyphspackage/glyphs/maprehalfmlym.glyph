@@ -1,0 +1,146 @@
+{
+category = Letter;
+glyphname = maprehalfmlym;
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (332,0);
+},
+{
+name = top;
+pos = (332,546);
+}
+);
+layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+shapes = (
+{
+ref = mamlym;
+},
+{
+pos = (665,0);
+ref = viramamlym;
+}
+);
+width = 665;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (280,0);
+},
+{
+name = top;
+pos = (361,554);
+}
+);
+layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+shapes = (
+{
+ref = mamlym;
+},
+{
+pos = (723,0);
+ref = viramamlym;
+}
+);
+width = 723;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (280,0);
+},
+{
+name = top;
+pos = (280,554);
+}
+);
+layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+shapes = (
+{
+ref = mamlym;
+},
+{
+pos = (561,0);
+ref = viramamlym;
+}
+);
+width = 561;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (251,0);
+},
+{
+name = top;
+pos = (251,546);
+}
+);
+layerId = UUID0;
+shapes = (
+{
+ref = mamlym;
+},
+{
+pos = (502,0);
+ref = viramamlym;
+}
+);
+width = 502;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (427,0);
+},
+{
+name = top;
+pos = (427,569);
+}
+);
+layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
+shapes = (
+{
+ref = mamlym;
+},
+{
+pos = (855,0);
+ref = viramamlym;
+}
+);
+width = 855;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (342,0);
+},
+{
+name = top;
+pos = (342,569);
+}
+);
+layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
+shapes = (
+{
+ref = mamlym;
+},
+{
+pos = (684,0);
+ref = viramamlym;
+}
+);
+width = 684;
+}
+);
+script = malayalam;
+subCategory = Halfform;
+}
