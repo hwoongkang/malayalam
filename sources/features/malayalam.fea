@@ -1,0 +1,92 @@
+# --------
+# classes
+# --------
+@mlym_dist = [
+exclam.mlym quotedbl.mlym quotesingle.mlym parenright.mlym asterisk.mlym question.mlym bracketright.mlym braceright.mlym quoteright.mlym quotedblright.mlym
+
+];
+
+@mlym_dist2 = [
+uni25CC amlym aamlym imlym iimlym umlym uumlym rvocalicmlym lvocalicmlym emlym eemlym aimlym omlym oomlym aumlym kamlym khamlym gamlym ghamlym ngamlym camlym chamlym jamlym jhamlym nyamlym ttamlym tthamlym ddamlym ddhamlym nnamlym tamlym thamlym damlym dhamlym namlym nnnamlym pamlym phamlym bamlym bhamlym mamlym yamlym ramlym rramlym lamlym llamlym lllamlym vamlym shamlym ssamlym samlym hamlym tttamlym evowelsignmlym eevowelsignmlym machillumlym yachillumlym lllachillumlym nnachillumlym nachillumlym rrachillumlym lachillumlym llachillumlym kachillumlym kaprehalfmlym khaprehalfmlym gaprehalfmlym ghaprehalfmlym ngaprehalfmlym caprehalfmlym chaprehalfmlym japrehalfmlym jhaprehalfmlym nyaprehalfmlym ttaprehalfmlym tthaprehalfmlym ddaprehalfmlym ddhaprehalfmlym nnaprehalfmlym taprehalfmlym thaprehalfmlym daprehalfmlym dhaprehalfmlym naprehalfmlym paprehalfmlym phaprehalfmlym baprehalfmlym bhaprehalfmlym maprehalfmlym yaprehalfmlym raprehalfmlym rraprehalfmlym laprehalfmlym llaprehalfmlym lllaprehalfmlym vaprehalfmlym shaprehalfmlym ssaprehalfmlym saprehalfmlym haprehalfmlym kassaprehalfmlym rapostmlym kakamlym katamlym kattamlym kalamlym kassamlym gagamlym gadamlym gamamlym ganamlym galamlym ngakamlym ngangamlym cacamlym cachamlym jajamlym janyamlym nyacamlym nyachamlym nyajamlym nyanyamlym ttattamlym ddaddamlym ddaddhamlym nnaddamlym nnaddhamlym nnamamlym nnannamlym nnattamlym tanamlym tabhamlym tamamlym tasamlym tatamlym tathamlym talamlym dadamlym dadhamlym nadamlym nadhamlym nanamlym namamlym narramlym natamlym nathamlym papamlym palamlym phalamlym babamlym badamlym badhamlym balamlym mamamlym mapamlym mapalamlym malamlym yayamlym rrarramlym lapamlym lalamlym llallamlym valamlym vavamlym shacamlym shachamlym shashamlym shalamlym ssattamlym sarrarramlym sasamlym sathamlym salamlym hamamlym hanamlym halamlym rapostaltmlym ttalvocalicmlym tthalvocalicmlym dalvocalicmlym bhalvocalicmlym malvocalicmlym ralvocalicmlym rralvocalicmlym lllalvocalicmlym ttallvocalicmlym tthallvocalicmlym dallvocalicmlym bhallvocalicmlym mallvocalicmlym rallvocalicmlym rrallvocalicmlym lllallvocalicmlym
+];
+
+@mlym_dist3 = [
+uni0D3C viramamlym kaprehalfmlym khaprehalfmlym gaprehalfmlym ghaprehalfmlym ngaprehalfmlym caprehalfmlym chaprehalfmlym japrehalfmlym jhaprehalfmlym nyaprehalfmlym ttaprehalfmlym tthaprehalfmlym ddaprehalfmlym ddhaprehalfmlym nnaprehalfmlym taprehalfmlym thaprehalfmlym daprehalfmlym dhaprehalfmlym naprehalfmlym paprehalfmlym phaprehalfmlym baprehalfmlym bhaprehalfmlym maprehalfmlym yaprehalfmlym raprehalfmlym rraprehalfmlym laprehalfmlym llaprehalfmlym lllaprehalfmlym vaprehalfmlym shaprehalfmlym ssaprehalfmlym saprehalfmlym haprehalfmlym kassaprehalfmlym nyacamlym
+];
+
+@mlym_dist4 = [
+aavowelsignmlym ivowelsignmlym iivowelsignmlym uvowelsignmlym uuvowelsignmlym rvocalicvowelsignmlym rrvocalicvowelsignmlym aulengthmarkmlym ivowelsignaltmlym ivowelsignalt2mlym iivowelsignaltmlym iivowelsignalt2mlym uvowelsignaltmlym uuvowelsignaltmlym rvocalicvowelsignaltmlym rrvocalicvowelsignaltmlym yapostaltmlym vapostaltmlym
+];
+
+@mlym_psts = [
+kattamlym kalamlym gagamlym galamlym ngakalamlym cacamlym cachamlym ttattamlym ddaddamlym ddaddhamlym nnannamlym talamlym dadamlym papamlym palamlym phalamlym babamlym badamlym badhamlym balamlym mapalamlym malamlym yayamlym rrarramlym lapamlym lalamlym valamlym vavamlym shashamlym shalamlym ssattamlym sarrarramlym sasamlym salamlym halamlym patamlym
+];
+
+@mlym_psts10 = [
+candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym candrabindu_0951mlym
+];
+
+@mlym_psts11 = [
+candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym candrabindu_0952mlym
+];
+
+@mlym_psts12 = [
+candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym candrabindu_1CDAmlym
+];
+
+@mlym_psts13 = [
+uni0D00 candrabindumlym uni0951 uni0952 uni1CDA candrabindu_0951mlym candrabindu_0952mlym candrabindu_1CDAmlym
+];
+
+@mlym_psts14 = [
+ttamlym tthamlym damlym bhamlym mamlym ramlym rramlym llamlym lllamlym tttamlym ttattamlym dadamlym malamlym rrarramlym
+];
+
+@mlym_psts15 = [
+llamlym rvocalicvowelsignmlym rrvocalicvowelsignmlym lvocalicvowelsignmlym llvocalicvowelsignmlym yapostmlym vapostmlym kattamlym kalamlym gagamlym galamlym ngakalamlym cacamlym cachamlym ttattamlym ddaddamlym ddaddhamlym nnannamlym talamlym dadamlym papamlym palamlym phalamlym babamlym badamlym badhamlym balamlym mapalamlym malamlym yayamlym rrarramlym lapamlym lalamlym llallamlym valamlym vavamlym shashamlym shalamlym ssattamlym sarrarramlym sasamlym salamlym halamlym rvocalicvowelsignaltmlym rrvocalicvowelsignaltmlym yapostaltmlym vapostaltmlym lvocalicvowelsignaltmlym llvocalicvowelsignaltmlym ttalvocalicmlym tthalvocalicmlym dalvocalicmlym bhalvocalicmlym malvocalicmlym ralvocalicmlym rralvocalicmlym lllalvocalicmlym ttallvocalicmlym tthallvocalicmlym dallvocalicmlym bhallvocalicmlym mallvocalicmlym rallvocalicmlym rrallvocalicmlym lllallvocalicmlym patamlym
+];
+
+@mlym_psts2 = [
+ivowelsignmlym iivowelsignmlym uvowelsignmlym uuvowelsignmlym rvocalicvowelsignmlym rrvocalicvowelsignmlym lvocalicvowelsignmlym llvocalicvowelsignmlym yapostmlym vapostmlym
+];
+
+@mlym_psts3 = [
+ivowelsignaltmlym iivowelsignaltmlym uvowelsignaltmlym uuvowelsignaltmlym rvocalicvowelsignaltmlym rrvocalicvowelsignaltmlym lvocalicvowelsignaltmlym llvocalicvowelsignaltmlym yapostaltmlym vapostaltmlym
+];
+
+@mlym_psts4 = [
+anusvaramlym visargamlym aavowelsignmlym ivowelsignmlym iivowelsignmlym uvowelsignmlym uuvowelsignmlym rvocalicvowelsignmlym rrvocalicvowelsignmlym aulengthmarkmlym yapostmlym vapostmlym yapostaltmlym vapostaltmlym lvocalicvowelsignaltmlym llvocalicvowelsignaltmlym
+];
+
+@mlym_psts5 = [
+candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym candrabindumlym
+];
+
+@mlym_psts6 = [
+uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951 uni0951
+];
+
+@mlym_psts7 = [
+uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952 uni0952
+];
+
+@mlym_psts8 = [
+uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA uni1CDA
+];
+
+@mlym_psts9 = [
+uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00 uni0D00
+];
+
+@mlym_EncodedConsonants = [
+amlym aamlym imlym iimlym umlym uumlym rvocalicmlym lvocalicmlym emlym eemlym aimlym omlym oomlym aumlym kamlym khamlym gamlym ghamlym ngamlym camlym chamlym jamlym jhamlym nyamlym ttamlym tthamlym ddamlym ddhamlym nnamlym tamlym thamlym damlym dhamlym namlym nnnamlym pamlym phamlym bamlym bhamlym mamlym yamlym ramlym rramlym lamlym llamlym lllamlym vamlym shamlym ssamlym samlym hamlym tttamlym 
+];
+
+
+
+# --------
+# lookups
+# --------
+# --------
+# features
+# --------
