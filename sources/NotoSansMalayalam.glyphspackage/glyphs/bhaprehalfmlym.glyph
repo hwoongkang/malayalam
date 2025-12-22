@@ -6,24 +6,47 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (297,0);
+pos = (288,0);
 },
 {
 name = top;
-pos = (297,546);
+pos = (303,548);
 }
 );
-layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+layerId = "355F7C6D-CBAA-4CEF-BB1A-7E0AA2D91E30";
 shapes = (
 {
 ref = bhamlym;
 },
 {
-pos = (594,0);
+pos = (606,0);
 ref = viramamlym;
 }
 );
-width = 594;
+width = 606;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (275,0);
+},
+{
+name = top;
+pos = (312,550);
+}
+);
+layerId = "D445FB3C-4065-4120-93BB-D8334D1A6834";
+shapes = (
+{
+ref = bhamlym;
+},
+{
+pos = (624,0);
+ref = viramamlym;
+}
+);
+width = 624;
 },
 {
 anchors = (
@@ -36,7 +59,7 @@ name = top;
 pos = (327,554);
 }
 );
-layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+layerId = "5E6C009E-D405-46B2-BD8B-D159DDE55EBC";
 shapes = (
 {
 ref = bhamlym;
@@ -52,93 +75,47 @@ width = 654;
 anchors = (
 {
 name = bottom;
-pos = (253,0);
+pos = (306,0);
 },
 {
 name = top;
-pos = (253,554);
+pos = (352,560);
 }
 );
-layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+layerId = "72ACC16C-3002-4B8C-A698-946D568A0EA4";
 shapes = (
 {
 ref = bhamlym;
 },
 {
-pos = (506,0);
+pos = (704,0);
 ref = viramamlym;
 }
 );
-width = 506;
+width = 704;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (229,0);
+pos = (338,0);
 },
 {
 name = top;
-pos = (229,546);
+pos = (367,563);
 }
 );
-layerId = UUID0;
+layerId = "4116F7AD-D29E-4D4E-A513-7E98D9F2982F";
 shapes = (
 {
 ref = bhamlym;
 },
 {
-pos = (458,0);
+pos = (734,0);
 ref = viramamlym;
 }
 );
-width = 458;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (392,0);
-},
-{
-name = top;
-pos = (392,569);
-}
-);
-layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
-shapes = (
-{
-ref = bhamlym;
-},
-{
-pos = (785,0);
-ref = viramamlym;
-}
-);
-width = 785;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (310,0);
-},
-{
-name = top;
-pos = (310,569);
-}
-);
-layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
-shapes = (
-{
-ref = bhamlym;
-},
-{
-pos = (621,0);
-ref = viramamlym;
-}
-);
-width = 621;
+width = 734;
 }
 );
 script = malayalam;

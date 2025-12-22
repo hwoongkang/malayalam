@@ -6,24 +6,47 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (291,0);
+pos = (282,0);
 },
 {
 name = top;
-pos = (291,546);
+pos = (297,548);
 }
 );
-layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+layerId = "355F7C6D-CBAA-4CEF-BB1A-7E0AA2D91E30";
 shapes = (
 {
 ref = damlym;
 },
 {
-pos = (583,0);
+pos = (595,0);
 ref = viramamlym;
 }
 );
-width = 583;
+width = 595;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (269,0);
+},
+{
+name = top;
+pos = (306,550);
+}
+);
+layerId = "D445FB3C-4065-4120-93BB-D8334D1A6834";
+shapes = (
+{
+ref = damlym;
+},
+{
+pos = (612,0);
+ref = viramamlym;
+}
+);
+width = 612;
 },
 {
 anchors = (
@@ -36,7 +59,7 @@ name = top;
 pos = (320,554);
 }
 );
-layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+layerId = "5E6C009E-D405-46B2-BD8B-D159DDE55EBC";
 shapes = (
 {
 ref = damlym;
@@ -52,93 +75,47 @@ width = 641;
 anchors = (
 {
 name = bottom;
-pos = (247,0);
+pos = (296,0);
 },
 {
 name = top;
-pos = (247,554);
+pos = (341,560);
 }
 );
-layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+layerId = "72ACC16C-3002-4B8C-A698-946D568A0EA4";
 shapes = (
 {
 ref = damlym;
 },
 {
-pos = (495,0);
+pos = (683,0);
 ref = viramamlym;
 }
 );
-width = 495;
+width = 683;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (224,0);
+pos = (325,0);
 },
 {
 name = top;
-pos = (224,546);
+pos = (354,563);
 }
 );
-layerId = UUID0;
+layerId = "4116F7AD-D29E-4D4E-A513-7E98D9F2982F";
 shapes = (
 {
 ref = damlym;
 },
 {
-pos = (448,0);
+pos = (708,0);
 ref = viramamlym;
 }
 );
-width = 448;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (375,0);
-},
-{
-name = top;
-pos = (375,569);
-}
-);
-layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
-shapes = (
-{
-ref = damlym;
-},
-{
-pos = (751,0);
-ref = viramamlym;
-}
-);
-width = 751;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (289,0);
-},
-{
-name = top;
-pos = (289,569);
-}
-);
-layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
-shapes = (
-{
-ref = damlym;
-},
-{
-pos = (579,0);
-ref = viramamlym;
-}
-);
-width = 579;
+width = 708;
 }
 );
 script = malayalam;

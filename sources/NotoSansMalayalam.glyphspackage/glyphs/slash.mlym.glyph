@@ -3,22 +3,37 @@ category = Punctuation;
 glyphname = slash.mlym;
 layers = (
 {
-layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+layerId = "355F7C6D-CBAA-4CEF-BB1A-7E0AA2D91E30";
 shapes = (
 {
 closed = 1;
 nodes = (
-(53,-244,l),
-(319,800,l),
-(292,800,l),
-(26,-244,l)
+(64,-244,l),
+(330,800,l),
+(291,800,l),
+(25,-244,l)
 );
 }
 );
-width = 345;
+width = 355;
 },
 {
-layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+layerId = "D445FB3C-4065-4120-93BB-D8334D1A6834";
+shapes = (
+{
+closed = 1;
+nodes = (
+(80,-244,l),
+(346,800,l),
+(290,800,l),
+(24,-244,l)
+);
+}
+);
+width = 369;
+},
+{
+layerId = "5E6C009E-D405-46B2-BD8B-D159DDE55EBC";
 shapes = (
 {
 closed = 1;
@@ -33,64 +48,34 @@ nodes = (
 width = 393;
 },
 {
-layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+layerId = "72ACC16C-3002-4B8C-A698-946D568A0EA4";
 shapes = (
 {
 closed = 1;
 nodes = (
-(99,-244,l),
-(362,800,l),
-(283,800,l),
-(20,-244,l)
+(132,-244,l),
+(398,800,l),
+(285,800,l),
+(19,-244,l)
 );
 }
 );
-width = 382;
+width = 417;
 },
 {
-layerId = UUID0;
+layerId = "4116F7AD-D29E-4D4E-A513-7E98D9F2982F";
 shapes = (
 {
 closed = 1;
 nodes = (
-(52,-244,l),
-(315,800,l),
-(288,800,l),
-(25,-244,l)
+(147,-244,l),
+(413,800,l),
+(285,800,l),
+(19,-244,l)
 );
 }
 );
-width = 340;
-},
-{
-layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
-shapes = (
-{
-closed = 1;
-nodes = (
-(174,-244,l),
-(440,800,l),
-(283,800,l),
-(17,-244,l)
-);
-}
-);
-width = 457;
-},
-{
-layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
-shapes = (
-{
-closed = 1;
-nodes = (
-(170,-244,l),
-(433,800,l),
-(280,800,l),
-(17,-244,l)
-);
-}
-);
-width = 450;
+width = 432;
 }
 );
 script = malayalam;

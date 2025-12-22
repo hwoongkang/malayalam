@@ -6,24 +6,47 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (423,0);
+pos = (407,0);
 },
 {
 name = top;
-pos = (423,546);
+pos = (430,548);
 }
 );
-layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+layerId = "355F7C6D-CBAA-4CEF-BB1A-7E0AA2D91E30";
 shapes = (
 {
 ref = dhamlym;
 },
 {
-pos = (846,0);
+pos = (859,0);
 ref = viramamlym;
 }
 );
-width = 846;
+width = 859;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (385,0);
+},
+{
+name = top;
+pos = (439,550);
+}
+);
+layerId = "D445FB3C-4065-4120-93BB-D8334D1A6834";
+shapes = (
+{
+ref = dhamlym;
+},
+{
+pos = (879,0);
+ref = viramamlym;
+}
+);
+width = 879;
 },
 {
 anchors = (
@@ -36,7 +59,7 @@ name = top;
 pos = (455,554);
 }
 );
-layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+layerId = "5E6C009E-D405-46B2-BD8B-D159DDE55EBC";
 shapes = (
 {
 ref = dhamlym;
@@ -52,93 +75,47 @@ width = 911;
 anchors = (
 {
 name = bottom;
-pos = (346,0);
+pos = (413,0);
 },
 {
 name = top;
-pos = (346,554);
+pos = (480,560);
 }
 );
-layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+layerId = "72ACC16C-3002-4B8C-A698-946D568A0EA4";
 shapes = (
 {
 ref = dhamlym;
 },
 {
-pos = (693,0);
+pos = (962,0);
 ref = viramamlym;
 }
 );
-width = 693;
+width = 962;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (319,0);
+pos = (453,0);
 },
 {
 name = top;
-pos = (319,546);
+pos = (496,563);
 }
 );
-layerId = UUID0;
+layerId = "4116F7AD-D29E-4D4E-A513-7E98D9F2982F";
 shapes = (
 {
 ref = dhamlym;
 },
 {
-pos = (638,0);
+pos = (992,0);
 ref = viramamlym;
 }
 );
-width = 638;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (522,0);
-},
-{
-name = top;
-pos = (522,569);
-}
-);
-layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
-shapes = (
-{
-ref = dhamlym;
-},
-{
-pos = (1044,0);
-ref = viramamlym;
-}
-);
-width = 1044;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (402,0);
-},
-{
-name = top;
-pos = (402,569);
-}
-);
-layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
-shapes = (
-{
-ref = dhamlym;
-},
-{
-pos = (805,0);
-ref = viramamlym;
-}
-);
-width = 805;
+width = 992;
 }
 );
 script = malayalam;

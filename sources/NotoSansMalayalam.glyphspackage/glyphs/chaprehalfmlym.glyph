@@ -6,24 +6,47 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (633,0);
+pos = (608,0);
 },
 {
 name = top;
-pos = (633,546);
+pos = (641,548);
 }
 );
-layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+layerId = "355F7C6D-CBAA-4CEF-BB1A-7E0AA2D91E30";
 shapes = (
 {
 ref = chamlym;
 },
 {
-pos = (1267,0);
+pos = (1284,0);
 ref = viramamlym;
 }
 );
-width = 1267;
+width = 1284;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (571,0);
+},
+{
+name = top;
+pos = (654,550);
+}
+);
+layerId = "D445FB3C-4065-4120-93BB-D8334D1A6834";
+shapes = (
+{
+ref = chamlym;
+},
+{
+pos = (1308,0);
+ref = viramamlym;
+}
+);
+width = 1308;
 },
 {
 anchors = (
@@ -36,7 +59,7 @@ name = top;
 pos = (674,554);
 }
 );
-layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+layerId = "5E6C009E-D405-46B2-BD8B-D159DDE55EBC";
 shapes = (
 {
 ref = chamlym;
@@ -52,93 +75,47 @@ width = 1349;
 anchors = (
 {
 name = bottom;
-pos = (509,0);
+pos = (607,0);
 },
 {
 name = top;
-pos = (509,554);
+pos = (709,560);
 }
 );
-layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+layerId = "72ACC16C-3002-4B8C-A698-946D568A0EA4";
 shapes = (
 {
 ref = chamlym;
 },
 {
-pos = (1018,0);
+pos = (1419,0);
 ref = viramamlym;
 }
 );
-width = 1018;
+width = 1419;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (470,0);
+pos = (666,0);
 },
 {
 name = top;
-pos = (470,546);
+pos = (730,563);
 }
 );
-layerId = UUID0;
+layerId = "4116F7AD-D29E-4D4E-A513-7E98D9F2982F";
 shapes = (
 {
 ref = chamlym;
 },
 {
-pos = (940,0);
+pos = (1461,0);
 ref = viramamlym;
 }
 );
-width = 940;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (766,0);
-},
-{
-name = top;
-pos = (766,569);
-}
-);
-layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
-shapes = (
-{
-ref = chamlym;
-},
-{
-pos = (1532,0);
-ref = viramamlym;
-}
-);
-width = 1532;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (588,0);
-},
-{
-name = top;
-pos = (588,569);
-}
-);
-layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
-shapes = (
-{
-ref = chamlym;
-},
-{
-pos = (1176,0);
-ref = viramamlym;
-}
-);
-width = 1176;
+width = 1461;
 }
 );
 script = malayalam;

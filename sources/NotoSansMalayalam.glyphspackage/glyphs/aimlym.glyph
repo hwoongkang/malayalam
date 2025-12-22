@@ -6,24 +6,48 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (908,0);
+pos = (877,0);
 },
 {
 name = top;
-pos = (908,546);
+pos = (925,548);
 }
 );
-layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+layerId = "355F7C6D-CBAA-4CEF-BB1A-7E0AA2D91E30";
 shapes = (
 {
 ref = evowelsignmlym;
 },
 {
-pos = (659,0);
+pos = (670,0);
 ref = emlym;
 }
 );
-width = 1816;
+width = 1851;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (832,0);
+},
+{
+name = top;
+pos = (951,550);
+}
+);
+layerId = "D445FB3C-4065-4120-93BB-D8334D1A6834";
+shapes = (
+{
+pos = (-1,0);
+ref = evowelsignmlym;
+},
+{
+pos = (687,0);
+ref = emlym;
+}
+);
+width = 1902;
 },
 {
 anchors = (
@@ -36,7 +60,7 @@ name = top;
 pos = (994,554);
 }
 );
-layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+layerId = "5E6C009E-D405-46B2-BD8B-D159DDE55EBC";
 shapes = (
 {
 pos = (-2,0);
@@ -53,94 +77,47 @@ width = 1988;
 anchors = (
 {
 name = bottom;
-pos = (755,0);
+pos = (904,0);
 },
 {
 name = top;
-pos = (755,554);
+pos = (1052,560);
 }
 );
-layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+layerId = "72ACC16C-3002-4B8C-A698-946D568A0EA4";
 shapes = (
 {
 ref = evowelsignmlym;
 },
 {
-pos = (549,0);
+pos = (762,0);
 ref = emlym;
 }
 );
-width = 1510;
+width = 2104;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (683,0);
+pos = (994,0);
 },
 {
 name = top;
-pos = (683,546);
+pos = (1087,563);
 }
 );
-layerId = UUID0;
+layerId = "4116F7AD-D29E-4D4E-A513-7E98D9F2982F";
 shapes = (
 {
 ref = evowelsignmlym;
 },
 {
-pos = (498,0);
+pos = (791,0);
 ref = emlym;
 }
 );
-width = 1366;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (1147,0);
-},
-{
-name = top;
-pos = (1147,569);
-}
-);
-layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
-shapes = (
-{
-pos = (2,0);
-ref = evowelsignmlym;
-},
-{
-pos = (839,0);
-ref = emlym;
-}
-);
-width = 2294;
-},
-{
-anchors = (
-{
-name = bottom;
-pos = (895,0);
-},
-{
-name = top;
-pos = (895,569);
-}
-);
-layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
-shapes = (
-{
-ref = evowelsignmlym;
-},
-{
-pos = (660,0);
-ref = emlym;
-}
-);
-width = 1791;
+width = 2175;
 }
 );
 script = malayalam;

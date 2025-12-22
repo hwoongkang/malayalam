@@ -6,24 +6,47 @@ layers = (
 anchors = (
 {
 name = top;
-pos = (746,546);
+pos = (766,548);
 }
 );
-layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+layerId = "355F7C6D-CBAA-4CEF-BB1A-7E0AA2D91E30";
 shapes = (
 {
 ref = evowelsignmlym;
 },
 {
-pos = (620,275);
+pos = (634,269);
 ref = period.mlym;
 },
 {
-pos = (791,0);
+pos = (818,0);
 ref = aulengthmarkmlym;
 }
 );
-width = 1493;
+width = 1532;
+},
+{
+anchors = (
+{
+name = top;
+pos = (794,550);
+}
+);
+layerId = "D445FB3C-4065-4120-93BB-D8334D1A6834";
+shapes = (
+{
+ref = evowelsignmlym;
+},
+{
+pos = (654,260);
+ref = period.mlym;
+},
+{
+pos = (858,0);
+ref = aulengthmarkmlym;
+}
+);
+width = 1589;
 },
 {
 anchors = (
@@ -32,7 +55,7 @@ name = top;
 pos = (842,554);
 }
 );
-layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+layerId = "5E6C009E-D405-46B2-BD8B-D159DDE55EBC";
 shapes = (
 {
 ref = evowelsignmlym;
@@ -52,93 +75,47 @@ width = 1684;
 anchors = (
 {
 name = top;
-pos = (643,554);
+pos = (893,560);
 }
 );
-layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
+layerId = "72ACC16C-3002-4B8C-A698-946D568A0EA4";
 shapes = (
 {
 ref = evowelsignmlym;
 },
 {
-pos = (501,248);
+pos = (730,233);
 ref = period.mlym;
 },
 {
-pos = (700,0);
+pos = (982,0);
 ref = aulengthmarkmlym;
 }
 );
-width = 1286;
+width = 1785;
 },
 {
 anchors = (
 {
 name = top;
-pos = (560,546);
+pos = (923,563);
 }
 );
-layerId = UUID0;
+layerId = "4116F7AD-D29E-4D4E-A513-7E98D9F2982F";
 shapes = (
 {
 ref = evowelsignmlym;
 },
 {
-pos = (439,275);
+pos = (756,226);
 ref = period.mlym;
 },
 {
-pos = (586,0);
+pos = (1016,0);
 ref = aulengthmarkmlym;
 }
 );
-width = 1120;
-},
-{
-anchors = (
-{
-name = top;
-pos = (975,569);
-}
-);
-layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
-shapes = (
-{
-ref = evowelsignmlym;
-},
-{
-pos = (799,214);
-ref = period.mlym;
-},
-{
-pos = (1074,0);
-ref = aulengthmarkmlym;
-}
-);
-width = 1951;
-},
-{
-anchors = (
-{
-name = top;
-pos = (777,569);
-}
-);
-layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
-shapes = (
-{
-ref = evowelsignmlym;
-},
-{
-pos = (624,214);
-ref = period.mlym;
-},
-{
-pos = (873,0);
-ref = aulengthmarkmlym;
-}
-);
-width = 1554;
+width = 1847;
 }
 );
 script = malayalam;

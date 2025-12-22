@@ -6,16 +6,31 @@ layers = (
 anchors = (
 {
 name = top;
-pos = (140,546);
+pos = (144,548);
 }
 );
-layerId = "4D83A9DC-8FB7-446F-9A35-7DCC3E64AC98";
+layerId = "355F7C6D-CBAA-4CEF-BB1A-7E0AA2D91E30";
 shapes = (
 {
 ref = rapostmlym;
 }
 );
-width = 281;
+width = 290;
+},
+{
+anchors = (
+{
+name = top;
+pos = (151,550);
+}
+);
+layerId = "D445FB3C-4065-4120-93BB-D8334D1A6834";
+shapes = (
+{
+ref = rapostmlym;
+}
+);
+width = 303;
 },
 {
 anchors = (
@@ -24,7 +39,7 @@ name = top;
 pos = (162,554);
 }
 );
-layerId = "EAD1E2BE-4A7F-4E9C-B677-063429CCD35D";
+layerId = "5E6C009E-D405-46B2-BD8B-D159DDE55EBC";
 shapes = (
 {
 ref = rapostmlym;
@@ -36,61 +51,31 @@ width = 325;
 anchors = (
 {
 name = top;
-pos = (139,554);
+pos = (173,560);
 }
 );
-layerId = "C7FB44D8-0AA6-40A2-9E07-7E0254BA0D6B";
-shapes = (
-{
-ref = rapostmlym;
-}
-);
-width = 279;
-},
-{
-anchors = (
-{
-name = top;
-pos = (123,546);
-}
-);
-layerId = UUID0;
-shapes = (
-{
-ref = rapostmlym;
-}
-);
-width = 247;
-},
-{
-anchors = (
-{
-name = top;
-pos = (190,569);
-}
-);
-layerId = "43C3EF94-D8C4-4226-80FB-D661263DD944";
-shapes = (
-{
-ref = rapostmlym;
-}
-);
-width = 380;
-},
-{
-anchors = (
-{
-name = top;
-pos = (173,569);
-}
-);
-layerId = "7D50CFCE-8270-4149-A6BB-939E1A586542";
+layerId = "72ACC16C-3002-4B8C-A698-946D568A0EA4";
 shapes = (
 {
 ref = rapostmlym;
 }
 );
 width = 346;
+},
+{
+anchors = (
+{
+name = top;
+pos = (179,563);
+}
+);
+layerId = "4116F7AD-D29E-4D4E-A513-7E98D9F2982F";
+shapes = (
+{
+ref = rapostmlym;
+}
+);
+width = 359;
 }
 );
 script = malayalam;
