@@ -5,15 +5,15 @@ layers = (
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (460,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (484,548);
 },
 {
-name = virama;
+name = virama_mlym;
 pos = (920,743);
 }
 );
@@ -132,15 +132,15 @@ width = 969;
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (437,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (496,550);
 },
 {
-name = virama;
+name = virama_mlym;
 pos = (936,731);
 }
 );
@@ -259,15 +259,15 @@ width = 993;
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (397,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (516,554);
 },
 {
-name = virama;
+name = virama_mlym;
 pos = (961,709);
 }
 );
@@ -386,15 +386,15 @@ width = 1033;
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (471,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (545,560);
 },
 {
-name = virama;
+name = virama_mlym;
 pos = (1006,709);
 }
 );
@@ -513,15 +513,15 @@ width = 1092;
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (517,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (563,563);
 },
 {
-name = virama;
+name = virama_mlym;
 pos = (1034,709);
 }
 );

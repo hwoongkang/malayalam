@@ -4,11 +4,11 @@ layers = (
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (565,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (597,548);
 }
 );
@@ -95,11 +95,11 @@ width = 1195;
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (531,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (609,550);
 }
 );
@@ -186,11 +186,11 @@ width = 1218;
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (472,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (628,554);
 }
 );
@@ -277,11 +277,11 @@ width = 1257;
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (560,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (657,560);
 }
 );
@@ -368,11 +368,11 @@ width = 1314;
 {
 anchors = (
 {
-name = bottom;
+name = bottom_mlym;
 pos = (613,0);
 },
 {
-name = top;
+name = top_mlym;
 pos = (674,563);
 }
 );
