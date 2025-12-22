@@ -87,6 +87,772 @@ amlym aamlym imlym iimlym umlym uumlym rvocalicmlym lvocalicmlym emlym eemlym ai
 # --------
 # lookups
 # --------
+
+lookup psts_mlm2_mlym_8 useExtension {
+# GSUB lookup 37, type 11 (Single)
+  sub @mlym_psts4 by @mlym_psts5;
+} psts_mlm2_mlym_8;
+
+lookup psts_mlm2_mlym_9 useExtension {
+# GSUB lookup 38, type 11 (Single)
+  sub @mlym_psts4 by @mlym_psts6;
+} psts_mlm2_mlym_9;
+
+lookup psts_mlm2_mlym_10 useExtension {
+# GSUB lookup 39, type 11 (Single)
+  sub @mlym_psts4 by @mlym_psts7;
+} psts_mlm2_mlym_10;
+
+lookup psts_mlm2_mlym_11 useExtension {
+# GSUB lookup 40, type 11 (Single)
+  sub @mlym_psts4 by @mlym_psts8;
+} psts_mlm2_mlym_11;
+
+lookup psts_mlm2_mlym_12 useExtension {
+# GSUB lookup 41, type 11 (Single)
+  sub @mlym_psts4 by @mlym_psts9;
+} psts_mlm2_mlym_12;
+
+lookup psts_mlm2_mlym_13 useExtension {
+# GSUB lookup 42, type 11 (Single)
+  sub @mlym_psts4 by @mlym_psts10;
+} psts_mlm2_mlym_13;
+
+lookup psts_mlm2_mlym_14 useExtension {
+# GSUB lookup 43, type 11 (Single)
+  sub @mlym_psts4 by @mlym_psts11;
+} psts_mlm2_mlym_14;
+
+lookup psts_mlm2_mlym_15 useExtension {
+# GSUB lookup 44, type 11 (Single)
+  sub @mlym_psts4 by @mlym_psts12;
+} psts_mlm2_mlym_15;
+
+lookup psts_mlm2_mlym_16 useExtension {
+# GSUB lookup 45, type 11 (Single)
+  sub @mlym_psts13 by [anusvaramlym anusvaramlym anusvaramlym anusvaramlym anusvaramlym anusvaramlym anusvaramlym anusvaramlym];
+} psts_mlm2_mlym_16;
+
+lookup psts_mlm2_mlym_17 useExtension {
+# GSUB lookup 46, type 11 (Single)
+  sub @mlym_psts13 by [visargamlym visargamlym visargamlym visargamlym visargamlym visargamlym visargamlym visargamlym];
+} psts_mlm2_mlym_17;
+
+lookup psts_mlm2_mlym_19 useExtension {
+# GSUB lookup 47, type 11 (Single)
+  sub @mlym_psts13 by [aavowelsignmlym aavowelsignmlym aavowelsignmlym aavowelsignmlym aavowelsignmlym aavowelsignmlym aavowelsignmlym aavowelsignmlym];
+} psts_mlm2_mlym_19;
+
+lookup psts_mlm2_mlym_20 useExtension {
+# GSUB lookup 48, type 11 (Single)
+  sub @mlym_psts13 by [ivowelsignmlym ivowelsignmlym ivowelsignmlym ivowelsignmlym ivowelsignmlym ivowelsignmlym ivowelsignmlym ivowelsignmlym];
+} psts_mlm2_mlym_20;
+
+lookup psts_mlm2_mlym_21 useExtension {
+# GSUB lookup 49, type 11 (Single)
+  sub @mlym_psts13 by [iivowelsignmlym iivowelsignmlym iivowelsignmlym iivowelsignmlym iivowelsignmlym iivowelsignmlym iivowelsignmlym iivowelsignmlym];
+} psts_mlm2_mlym_21;
+
+lookup psts_mlm2_mlym_22 useExtension {
+# GSUB lookup 50, type 11 (Single)
+  sub @mlym_psts13 by [uvowelsignmlym uvowelsignmlym uvowelsignmlym uvowelsignmlym uvowelsignmlym uvowelsignmlym uvowelsignmlym uvowelsignmlym];
+} psts_mlm2_mlym_22;
+
+lookup psts_mlm2_mlym_23 useExtension {
+# GSUB lookup 51, type 11 (Single)
+  sub @mlym_psts13 by [uuvowelsignmlym uuvowelsignmlym uuvowelsignmlym uuvowelsignmlym uuvowelsignmlym uuvowelsignmlym uuvowelsignmlym uuvowelsignmlym];
+} psts_mlm2_mlym_23;
+
+lookup psts_mlm2_mlym_24 useExtension {
+# GSUB lookup 52, type 11 (Single)
+  sub @mlym_psts13 by [rvocalicvowelsignmlym rvocalicvowelsignmlym rvocalicvowelsignmlym rvocalicvowelsignmlym rvocalicvowelsignmlym rvocalicvowelsignmlym rvocalicvowelsignmlym rvocalicvowelsignmlym];
+} psts_mlm2_mlym_24;
+
+lookup psts_mlm2_mlym_25 useExtension {
+# GSUB lookup 53, type 11 (Single)
+  sub @mlym_psts13 by [rrvocalicvowelsignmlym rrvocalicvowelsignmlym rrvocalicvowelsignmlym rrvocalicvowelsignmlym rrvocalicvowelsignmlym rrvocalicvowelsignmlym rrvocalicvowelsignmlym rrvocalicvowelsignmlym];
+} psts_mlm2_mlym_25;
+
+lookup psts_mlm2_mlym_26 useExtension {
+# GSUB lookup 54, type 11 (Single)
+  sub @mlym_psts13 by [aulengthmarkmlym aulengthmarkmlym aulengthmarkmlym aulengthmarkmlym rrvocalicvowelsignmlym aulengthmarkmlym aulengthmarkmlym aulengthmarkmlym];
+} psts_mlm2_mlym_26;
+
+lookup psts_mlm2_mlym_30 useExtension {
+# GSUB lookup 55, type 11 (Single)
+  sub @mlym_psts13 by [lvocalicvowelsignaltmlym lvocalicvowelsignaltmlym lvocalicvowelsignaltmlym lvocalicvowelsignaltmlym lvocalicvowelsignaltmlym lvocalicvowelsignaltmlym lvocalicvowelsignaltmlym lvocalicvowelsignaltmlym];
+} psts_mlm2_mlym_30;
+
+lookup psts_mlm2_mlym_31 useExtension {
+# GSUB lookup 56, type 11 (Single)
+  sub @mlym_psts13 by [llvocalicvowelsignaltmlym llvocalicvowelsignaltmlym llvocalicvowelsignaltmlym llvocalicvowelsignaltmlym llvocalicvowelsignaltmlym llvocalicvowelsignaltmlym llvocalicvowelsignaltmlym llvocalicvowelsignaltmlym];
+} psts_mlm2_mlym_31;
+
+lookup psts_mlm2_mlym_37 useExtension {
+# GSUB lookup 57, type 11 (Single)
+  sub @mlym_psts13 by [yapostmlym yapostmlym yapostmlym yapostmlym yapostmlym yapostmlym yapostmlym yapostmlym];
+} psts_mlm2_mlym_37;
+
+lookup psts_mlm2_mlym_33 useExtension {
+# GSUB lookup 58, type 11 (Single)
+  sub @mlym_psts13 by [vapostmlym vapostmlym vapostmlym vapostmlym vapostmlym vapostmlym vapostmlym vapostmlym];
+} psts_mlm2_mlym_33;
+
+lookup psts_mlm2_mlym_34 useExtension {
+# GSUB lookup 59, type 11 (Single)
+  sub @mlym_psts13 by [yapostaltmlym yapostaltmlym yapostaltmlym yapostaltmlym yapostaltmlym yapostaltmlym yapostaltmlym yapostaltmlym];
+} psts_mlm2_mlym_34;
+
+lookup psts_mlm2_mlym_35 useExtension {
+# GSUB lookup 60, type 11 (Single)
+  sub @mlym_psts13 by [vapostmlym vapostaltmlym vapostaltmlym vapostaltmlym vapostaltmlym vapostaltmlym vapostaltmlym vapostmlym];
+} psts_mlm2_mlym_35;
+
+
+lookup mlym_psts_rlig_1 useExtension {
+# GSUB lookup 62, type 14 (Ligature)
+  sub gamlym uni0307 by gadotabove;
+  sub gamlym uni0323 by gadotbelow;
+  sub dhamlym uni0307 by dhadotabove;
+  sub dhamlym uni0323 by dhadotbelow;
+  sub namlym ivowelsignmlym uni0307 by nidotabove;
+  sub namlym ivowelsignmlym uni0323 by nidotbelow;
+  sub namlym uni0307 ivowelsignmlym by nidotabove;
+  sub namlym uni0323 ivowelsignmlym by nidotbelow;
+  sub pamlym uni0307 by padotabove;
+  sub pamlym uni0323 by padotbelow;
+  sub mamlym uni0307 by madotabove;
+  sub mamlym uni0323 by madotbelow;
+  sub ramlym ivowelsignmlym uni0307 by ridotabove;
+  sub ramlym ivowelsignmlym uni0323 by ridotbelow;
+  sub ramlym uni0307 ivowelsignmlym by ridotabove;
+  sub ramlym uni0323 ivowelsignmlym by ridotbelow;
+  sub samlym uni0307 by sadotabove;
+  sub samlym uni0323 by sadotbelow;
+} mlym_psts_rlig_1;
+
+lookup psts_mlym_3 useExtension {
+# GSUB lookup 15, type 11 (Single)
+  sub [yapostmlym vapostmlym] by [viramamlym viramamlym];
+} psts_mlym_3;
+
+lookup psts_mlym_4 useExtension {
+# GSUB lookup 16, type 11 (Single)
+  sub [yapostmlym vapostmlym] by [yayamlym vavamlym];
+} psts_mlym_4;
+
+lookup pref_mlm2_pstf_mlm2_1 useExtension {
+# GSUB lookup 17, type 12 (Multiple)
+  sub vapostmlym by viramamlym vamlym;
+  sub rapostmlym by viramamlym ramlym;
+} pref_mlm2_pstf_mlm2_1;
+
+lookup psts_mlm2_2 useExtension {
+# GSUB lookup 19, type 12 (Multiple)
+  sub kattamlym by kamlym viramamlym ttamlym;
+  sub kalamlym by kamlym viramamlym lamlym;
+  sub gagamlym by gamlym viramamlym gamlym;
+  sub galamlym by gamlym viramamlym lamlym;
+  sub ngakalamlym by ngakamlym viramamlym lamlym;
+  sub cacamlym by camlym viramamlym camlym;
+  sub cachamlym by camlym viramamlym chamlym;
+  sub ttattamlym by ttamlym viramamlym ttamlym;
+  sub ddaddamlym by ddamlym viramamlym ddamlym;
+  sub ddaddhamlym by ddamlym viramamlym ddhamlym;
+  sub nnannamlym by nnamlym viramamlym nnamlym;
+  sub talamlym by tamlym viramamlym lamlym;
+  sub dadamlym by damlym viramamlym damlym;
+  sub papamlym by pamlym viramamlym pamlym;
+  sub palamlym by pamlym viramamlym lamlym;
+  sub phalamlym by phamlym viramamlym lamlym;
+  sub babamlym by bamlym viramamlym bamlym;
+  sub badamlym by bamlym viramamlym damlym;
+  sub badhamlym by bamlym viramamlym dhamlym;
+  sub balamlym by bamlym viramamlym lamlym;
+  sub mapalamlym by mapamlym viramamlym lamlym;
+  sub malamlym by mamlym viramamlym lamlym;
+  sub yayamlym by yamlym viramamlym yamlym;
+  sub rrarramlym by rramlym viramamlym rramlym;
+  sub lapamlym by lamlym viramamlym pamlym;
+  sub lalamlym by lamlym viramamlym lamlym;
+  sub valamlym by vamlym viramamlym lamlym;
+  sub vavamlym by vamlym viramamlym vamlym;
+  sub shashamlym by shamlym viramamlym shamlym;
+  sub shalamlym by shamlym viramamlym lamlym;
+  sub ssattamlym by ssamlym viramamlym ttamlym;
+  sub sarrarramlym by samlym viramamlym rraprehalfmlym rramlym;
+  sub sasamlym by samlym viramamlym samlym;
+  sub salamlym by samlym viramamlym lamlym;
+  sub halamlym by hamlym viramamlym lamlym;
+  sub patamlym by pamlym viramamlym tamlym;
+} psts_mlm2_2;
+
+lookup psts_mlym_6 useExtension {
+# GSUB lookup 21, type 12 (Multiple)
+  sub kattamlym by kaprehalfmlym ttamlym;
+  sub kalamlym by kaprehalfmlym lamlym;
+  sub gagamlym by gaprehalfmlym gamlym;
+  sub galamlym by gaprehalfmlym lamlym;
+  sub ngakalamlym by ngakamlym viramamlym lamlym;
+  sub cacamlym by caprehalfmlym camlym;
+  sub cachamlym by caprehalfmlym chamlym;
+  sub ttattamlym by ttaprehalfmlym ttamlym;
+  sub ddaddamlym by ddaprehalfmlym ddamlym;
+  sub ddaddhamlym by ddaprehalfmlym ddhamlym;
+  sub nnannamlym by nnaprehalfmlym nnamlym;
+  sub talamlym by taprehalfmlym lamlym;
+  sub dadamlym by daprehalfmlym damlym;
+  sub papamlym by paprehalfmlym pamlym;
+  sub palamlym by paprehalfmlym lamlym;
+  sub phalamlym by phaprehalfmlym lamlym;
+  sub babamlym by baprehalfmlym bamlym;
+  sub badamlym by baprehalfmlym damlym;
+  sub badhamlym by baprehalfmlym dhamlym;
+  sub balamlym by baprehalfmlym lamlym;
+  sub mapalamlym by mapamlym viramamlym lamlym;
+  sub malamlym by maprehalfmlym lamlym;
+  sub yayamlym by yaprehalfmlym lamlym;
+  sub rrarramlym by rraprehalfmlym rramlym;
+  sub lapamlym by laprehalfmlym pamlym;
+  sub lalamlym by laprehalfmlym lamlym;
+  sub valamlym by vaprehalfmlym lamlym;
+  sub vavamlym by vaprehalfmlym lamlym;
+  sub shashamlym by shaprehalfmlym shamlym;
+  sub shalamlym by shaprehalfmlym lamlym;
+  sub ssattamlym by ssaprehalfmlym ttamlym;
+  sub sarrarramlym by saprehalfmlym rraprehalfmlym rramlym;
+  sub sasamlym by saprehalfmlym samlym;
+  sub salamlym by saprehalfmlym lamlym;
+  sub halamlym by haprehalfmlym lamlym;
+  sub patamlym by paprehalfmlym tamlym;
+} psts_mlym_6;
+
+lookup psts_mlm2_mlym_3 useExtension {
+# GSUB lookup 25, type 11 (Single)
+  sub rapostmlym by rapostaltmlym;
+} psts_mlm2_mlym_3;
+
+lookup psts_mlm2_mlym_5 useExtension {
+# GSUB lookup 27, type 14 (Ligature)
+  sub viramamlym rephmlym by rephviramamlym;
+  sub rephmlym iivowelsignmlym by rephiivowelmlym;
+  sub rephmlym ivowelsignmlym by rephivowelmlym;
+  sub rephmlym viramamlym by rephviramamlym;
+} psts_mlm2_mlym_5;
+
+lookup psts_mlm2_mlym_28 useExtension {
+# GSUB lookup 32, type 11 (Single)
+  sub [ivowelsignmlym iivowelsignmlym] by [ivowelsignalt2mlym iivowelsignalt2mlym];
+} psts_mlm2_mlym_28;
+
+lookup psts_mlm2_mlym_1 useExtension {
+# GSUB lookup 33, type 11 (Single)
+  sub @mlym_psts2 by @mlym_psts3;
+} psts_mlm2_mlym_1;
+
+lookup mlym_psts_alt_1 useExtension {
+  lookupflag IgnoreBaseGlyphs;
+ sub rephmlym candrabindumlym by candrabindu_rephmlym;
+} mlym_psts_alt_1;
+
+lookup MlymAkhands useExtension {
+
+sub kamlym uni200D viramamlym ttamlym by kattamlym;
+sub kamlym viramamlym kamlym by kakamlym;
+sub kamlym viramamlym lamlym by kalamlym;
+sub kamlym viramamlym ssamlym by kassamlym;
+sub kamlym viramamlym tamlym by katamlym;
+sub gamlym uni200D viramamlym damlym by gadamlym;
+sub gamlym uni200D viramamlym mamlym by gamamlym;
+sub gamlym uni200D viramamlym namlym by ganamlym;
+sub gamlym viramamlym gamlym by gagamlym;
+sub gamlym viramamlym lamlym by galamlym;
+sub gamlym viramamlym mamlym by gamamlym;
+sub gamlym viramamlym namlym by ganamlym;
+sub ngamlym viramamlym kamlym viramamlym lamlym by ngakalamlym;
+sub ngamlym viramamlym kamlym by ngakamlym;
+sub ngamlym viramamlym ngamlym by ngangamlym;
+sub camlym viramamlym camlym by cacamlym;
+sub camlym viramamlym chamlym by cachamlym;
+sub jamlym viramamlym jamlym by jajamlym;
+sub jamlym viramamlym nyamlym by janyamlym;
+sub nyamlym uni200D viramamlym chamlym by nyachamlym;
+sub nyamlym viramamlym camlym by nyacamlym;
+sub nyamlym viramamlym jamlym by nyajamlym;
+sub nyamlym viramamlym nyamlym by nyanyamlym;
+sub ttamlym viramamlym ttamlym by ttattamlym;
+sub ddamlym viramamlym ddamlym by ddaddamlym;
+sub ddamlym viramamlym ddhamlym by ddaddhamlym;
+sub nnamlym uni200D viramamlym ddhamlym by nnaddhamlym;
+sub nnamlym viramamlym ddamlym by nnaddamlym;
+sub nnamlym viramamlym mamlym by nnamamlym;
+sub nnamlym viramamlym nnamlym by nnannamlym;
+sub nnamlym viramamlym ttamlym by nnattamlym;
+sub nnamlym viramamlym uni200D by nnachillumlym;
+sub tamlym uni200D viramamlym bhamlym by tabhamlym;
+sub tamlym viramamlym bhamlym by tabhamlym;
+sub tamlym viramamlym lamlym by talamlym;
+sub tamlym viramamlym mamlym by tamamlym;
+sub tamlym viramamlym namlym by tanamlym;
+sub tamlym viramamlym samlym by tasamlym;
+sub tamlym viramamlym tamlym by tatamlym;
+sub tamlym viramamlym thamlym by tathamlym;
+sub damlym viramamlym damlym by dadamlym;
+sub damlym viramamlym dhamlym by dadhamlym;
+sub namlym uni200D viramamlym thamlym by nathamlym;
+sub namlym viramamlym uni200D rramlym by narramlym;
+sub namlym viramamlym damlym by nadamlym;
+sub namlym viramamlym dhamlym by nadhamlym;
+sub namlym viramamlym mamlym by namamlym;
+sub namlym viramamlym namlym by nanamlym;
+sub namlym viramamlym rramlym by narramlym;
+sub namlym viramamlym tamlym by natamlym;
+sub namlym viramamlym thamlym by nathamlym;
+sub namlym viramamlym uni200D by nachillumlym;
+sub pamlym uni200D viramamlym tamlym by patamlym;
+sub pamlym viramamlym lamlym by palamlym;
+sub pamlym viramamlym pamlym by papamlym;
+sub phamlym viramamlym lamlym by phalamlym;
+sub bamlym uni200D viramamlym damlym by badamlym;
+sub bamlym uni200D viramamlym dhamlym by badhamlym;
+sub bamlym viramamlym bamlym by babamlym;
+sub bamlym viramamlym lamlym by balamlym;
+sub mamlym viramamlym pamlym viramamlym lamlym by mapalamlym;
+sub mamlym viramamlym lamlym by malamlym;
+sub mamlym viramamlym mamlym by mamamlym;
+sub mamlym viramamlym pamlym by mapamlym;
+sub yamlym viramamlym yamlym by yayamlym;
+sub ramlym viramamlym uni200D by rrachillumlym;
+sub rramlym viramamlym rramlym by rrarramlym;
+sub lamlym uni200D viramamlym pamlym by lapamlym;
+sub lamlym viramamlym lamlym by lalamlym;
+sub lamlym viramamlym pamlym by lapamlym;
+sub lamlym viramamlym uni200D by lachillumlym;
+sub llamlym viramamlym llamlym by llallamlym;
+sub llamlym viramamlym uni200D by llachillumlym;
+sub vamlym viramamlym lamlym by valamlym;
+sub vamlym viramamlym vamlym by vavamlym;
+sub shamlym uni200D viramamlym chamlym by shachamlym;
+sub shamlym viramamlym camlym by shacamlym;
+sub shamlym viramamlym lamlym by shalamlym;
+sub shamlym viramamlym shamlym by shashamlym;
+sub ssamlym uni200D viramamlym ttamlym by ssattamlym;
+sub samlym viramamlym rramlym viramamlym rramlym by sarrarramlym;
+sub samlym uni200D viramamlym thamlym by sathamlym;
+sub samlym viramamlym lamlym by salamlym;
+sub samlym viramamlym samlym by sasamlym;
+sub samlym viramamlym thamlym by sathamlym;
+sub hamlym uni200D viramamlym mamlym by hamamlym;
+sub hamlym uni200D viramamlym namlym by hanamlym;
+sub hamlym viramamlym lamlym by halamlym;
+sub hamlym viramamlym mamlym by hamamlym;
+sub hamlym viramamlym namlym by hanamlym;
+sub nachillumlym viramamlym rramlym by narramlym;
+
+} MlymAkhands;
+
+
+
 # --------
 # features
 # --------
+
+feature rlig {
+    lookup mlym_psts_rlig_1;
+    lookup mlym_psts_alt_1; 
+} rlig;
+
+feature akhn {
+    # Don't use akhand forms for second level conjuncts (#26)
+    ignore sub @mlym_EncodedConsonants' uni200D viramamlym @mlym_EncodedConsonants viramamlym;
+    ignore sub @mlym_EncodedConsonants' viramamlym @mlym_EncodedConsonants viramamlym;
+    sub @mlym_EncodedConsonants' lookup MlymAkhands [uni200D viramamlym];
+} akhn;
+
+feature pref {
+    # GSUB feature: Pre-base Forms
+    # Lookups: 2
+
+    script mlm2; # Malayalam v.2
+    sub viramamlym ramlym by rapostmlym;
+    sub yamlym rapostmlym' lookup pref_mlm2_pstf_mlm2_1;
+    sub lllamlym rapostmlym' lookup pref_mlm2_pstf_mlm2_1;
+    language MAL ; # Malayalam
+
+} pref;
+
+feature half {
+    # GSUB feature: Half Forms
+# Lookups: 1
+
+  script mlym; # Malayalam
+  sub kamlym viramamlym by kaprehalfmlym;
+  sub khamlym viramamlym by khaprehalfmlym;
+  sub gamlym viramamlym by gaprehalfmlym;
+  sub ghamlym viramamlym by ghaprehalfmlym;
+  sub ngamlym viramamlym by ngaprehalfmlym;
+  sub camlym viramamlym by caprehalfmlym;
+  sub chamlym viramamlym by chaprehalfmlym;
+  sub jamlym viramamlym by japrehalfmlym;
+  sub jhamlym viramamlym by jhaprehalfmlym;
+  sub nyamlym viramamlym by nyaprehalfmlym;
+  sub ttamlym viramamlym by ttaprehalfmlym;
+  sub tthamlym viramamlym by tthaprehalfmlym;
+  sub ddamlym viramamlym by ddaprehalfmlym;
+  sub ddhamlym viramamlym by ddhaprehalfmlym;
+  sub nnamlym viramamlym uni200D by nnachillumlym;
+  sub nnamlym viramamlym by nnaprehalfmlym;
+  sub tamlym viramamlym by taprehalfmlym;
+  sub thamlym viramamlym by thaprehalfmlym;
+  sub damlym viramamlym by daprehalfmlym;
+  sub dhamlym viramamlym by dhaprehalfmlym;
+  sub namlym viramamlym uni200D by nachillumlym;
+  sub namlym viramamlym by naprehalfmlym;
+  sub pamlym viramamlym by paprehalfmlym;
+  sub phamlym viramamlym by phaprehalfmlym;
+  sub bamlym viramamlym by baprehalfmlym;
+  sub bhamlym viramamlym by bhaprehalfmlym;
+  sub mamlym viramamlym by maprehalfmlym;
+  sub yamlym viramamlym by yaprehalfmlym;
+  sub ramlym viramamlym uni200D by rrachillumlym;
+  sub ramlym viramamlym by raprehalfmlym;
+  sub rramlym viramamlym by rraprehalfmlym;
+  sub lamlym viramamlym uni200D by lachillumlym;
+  sub lamlym viramamlym by laprehalfmlym;
+  sub llamlym viramamlym uni200D by llachillumlym;
+  sub llamlym viramamlym by llaprehalfmlym;
+  sub lllamlym viramamlym by lllaprehalfmlym;
+  sub vamlym viramamlym by vaprehalfmlym;
+  sub shamlym viramamlym by shaprehalfmlym;
+  sub ssamlym viramamlym by ssaprehalfmlym;
+  sub samlym viramamlym by saprehalfmlym;
+  sub hamlym viramamlym by haprehalfmlym;
+  sub kassamlym viramamlym by kassaprehalfmlym;
+    language MAL ; # Malayalam
+
+} half;
+
+feature blwf {
+    # GSUB feature: Below-base Forms
+    # Lookups: 2
+    script mlym; # Malayalam
+    sub lamlym viramamlym by lasubscriptmlym;
+    sub lasubscriptmlym by viramamlym lamlym;
+    language MAL ; # Malayalam
+
+} blwf;
+
+feature pstf {
+    # GSUB feature: Post-base Forms
+# Lookups: 3
+
+  script mlm2; # Malayalam v.2
+  sub viramamlym vamlym by vapostmlym;
+  sub viramamlym yamlym by yapostmlym;
+  sub vapostmlym rapostmlym' lookup pref_mlm2_pstf_mlm2_1;
+    language MAL ; # Malayalam
+
+  script mlym; # Malayalam
+  sub yamlym viramamlym by yapostmlym;
+  sub ramlym viramamlym by rapostmlym;
+  sub vamlym viramamlym by vapostmlym;
+    language MAL ; # Malayalam
+
+} pstf;
+
+feature psts {
+    # GSUB feature: Post-base Substitutions
+# Lookups: 17
+
+
+
+  script mlm2; # Malayalam v.2
+
+
+  lookup psts_mlm2_1 useExtension {
+  # GSUB lookup 18, type 16 (Chaining Context)
+    lookupflag 512;
+    sub @mlym_psts' lookup psts_mlm2_2 [lvocalicvowelsignmlym llvocalicvowelsignmlym];
+    sub narramlym [lvocalicvowelsignmlym llvocalicvowelsignmlym]' lookup psts_mlm2_mlym_1;
+  } psts_mlm2_1;
+
+
+  lookup psts_mlm2_mlym_2 useExtension {
+  # GSUB lookup 22, type 14 (Ligature)
+    lookupflag 512;
+    sub ttamlym llvocalicvowelsignmlym by ttallvocalicmlym;
+    sub ttamlym lvocalicvowelsignmlym by ttalvocalicmlym;
+    sub tthamlym llvocalicvowelsignmlym by tthallvocalicmlym;
+    sub tthamlym lvocalicvowelsignmlym by tthalvocalicmlym;
+    sub damlym llvocalicvowelsignmlym by dallvocalicmlym;
+    sub damlym lvocalicvowelsignmlym by dalvocalicmlym;
+    sub bhamlym llvocalicvowelsignmlym by bhallvocalicmlym;
+    sub bhamlym lvocalicvowelsignmlym by bhalvocalicmlym;
+    sub mamlym llvocalicvowelsignmlym by mallvocalicmlym;
+    sub mamlym lvocalicvowelsignmlym by malvocalicmlym;
+    sub ramlym llvocalicvowelsignmlym by rallvocalicmlym;
+    sub ramlym lvocalicvowelsignmlym by ralvocalicmlym;
+    sub rramlym llvocalicvowelsignmlym by rrallvocalicmlym;
+    sub rramlym lvocalicvowelsignmlym by rralvocalicmlym;
+    sub lllamlym llvocalicvowelsignmlym by lllallvocalicmlym;
+    sub lllamlym lvocalicvowelsignmlym by lllalvocalicmlym;
+  } psts_mlm2_mlym_2;
+
+
+  lookup psts_mlm2_5 useExtension {
+  # GSUB lookup 23, type 16 (Chaining Context)
+    lookupflag 0;
+    sub rapostmlym' lookup psts_mlm2_mlym_3 [llamlym cachamlym ttattamlym malamlym llallamlym];
+  } psts_mlm2_5;
+
+
+  lookup psts_mlm2_mlym_4 useExtension {
+  # GSUB lookup 26, type 16 (Chaining Context)
+    sub @mlym_psts14 rephmlym' lookup psts_mlm2_mlym_5 viramamlym';
+    sub @mlym_psts14 rephmlym' lookup psts_mlm2_mlym_5 [ivowelsignmlym iivowelsignmlym]';
+    sub @mlym_psts14 viramamlym' lookup psts_mlm2_mlym_5 rephmlym';
+  } psts_mlm2_mlym_4;
+
+
+  lookup psts_mlm2_mlym_6 useExtension {
+  # GSUB lookup 28, type 14 (Ligature)
+    sub candrabindumlym uni0951 by candrabindu_0951mlym;
+    sub candrabindumlym uni0952 by candrabindu_0952mlym;
+    sub candrabindumlym uni1CDA by candrabindu_1CDAmlym;
+  } psts_mlm2_mlym_6;
+
+
+  lookup psts_mlm2_mlym_7 useExtension {
+  # GSUB lookup 29, type 15 (Context)
+    sub anusvaramlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_16;
+    sub anusvaramlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_16;
+    sub anusvaramlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_16;
+    sub anusvaramlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_16;
+    sub anusvaramlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_16;
+    sub anusvaramlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_16;
+    sub anusvaramlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_16;
+    sub anusvaramlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_16;
+    sub visargamlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_17;
+    sub visargamlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_17;
+    sub visargamlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_17;
+    sub visargamlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_17;
+    sub visargamlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_17;
+    sub visargamlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_17;
+    sub visargamlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_17;
+    sub visargamlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_17;
+  } psts_mlm2_mlym_7;
+
+
+  lookup psts_mlm2_mlym_18 useExtension {
+  # GSUB lookup 30, type 15 (Context)
+    sub aavowelsignmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_19;
+    sub aavowelsignmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_19;
+    sub aavowelsignmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_19;
+    sub aavowelsignmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_19;
+    sub aavowelsignmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_19;
+    sub aavowelsignmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_19;
+    sub aavowelsignmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_19;
+    sub aavowelsignmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_19;
+    sub ivowelsignmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_20;
+    sub ivowelsignmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_20;
+    sub ivowelsignmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_20;
+    sub ivowelsignmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_20;
+    sub ivowelsignmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_20;
+    sub ivowelsignmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_20;
+    sub ivowelsignmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_20;
+    sub ivowelsignmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_20;
+    sub iivowelsignmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_21;
+    sub iivowelsignmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_21;
+    sub iivowelsignmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_21;
+    sub iivowelsignmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_21;
+    sub iivowelsignmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_21;
+    sub iivowelsignmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_21;
+    sub iivowelsignmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_21;
+    sub iivowelsignmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_21;
+    sub uvowelsignmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_22;
+    sub uvowelsignmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_22;
+    sub uvowelsignmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_22;
+    sub uvowelsignmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_22;
+    sub uvowelsignmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_22;
+    sub uvowelsignmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_22;
+    sub uvowelsignmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_22;
+    sub uvowelsignmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_22;
+    sub uuvowelsignmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_23;
+    sub uuvowelsignmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_23;
+    sub uuvowelsignmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_23;
+    sub uuvowelsignmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_23;
+    sub uuvowelsignmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_23;
+    sub uuvowelsignmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_23;
+    sub uuvowelsignmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_23;
+    sub uuvowelsignmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_23;
+    sub rvocalicvowelsignmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_24;
+    sub rvocalicvowelsignmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_24;
+    sub rvocalicvowelsignmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_24;
+    sub rvocalicvowelsignmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_24;
+    sub rvocalicvowelsignmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_24;
+    sub rvocalicvowelsignmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_24;
+    sub rvocalicvowelsignmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_24;
+    sub rvocalicvowelsignmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_24;
+    sub rrvocalicvowelsignmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_25;
+    sub rrvocalicvowelsignmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_25;
+    sub rrvocalicvowelsignmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_25;
+    sub rrvocalicvowelsignmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_25;
+    sub rrvocalicvowelsignmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_25;
+    sub rrvocalicvowelsignmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_25;
+    sub rrvocalicvowelsignmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_25;
+    sub rrvocalicvowelsignmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_25;
+    sub aulengthmarkmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_26;
+    sub aulengthmarkmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_26;
+    sub aulengthmarkmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_26;
+    sub aulengthmarkmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_26;
+    sub aulengthmarkmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_26;
+    sub aulengthmarkmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_26;
+    sub aulengthmarkmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_26;
+    sub aulengthmarkmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_26;
+  } psts_mlm2_mlym_18;
+
+
+  lookup psts_mlm2_mlym_27 useExtension {
+  # GSUB lookup 31, type 16 (Chaining Context)
+    sub @mlym_psts15 [uvowelsignmlym uuvowelsignmlym rvocalicvowelsignmlym rrvocalicvowelsignmlym lvocalicvowelsignmlym llvocalicvowelsignmlym yapostmlym vapostmlym]' lookup psts_mlm2_mlym_1;
+    sub narramlym [uvowelsignmlym uuvowelsignmlym rvocalicvowelsignmlym rrvocalicvowelsignmlym lvocalicvowelsignmlym llvocalicvowelsignmlym yapostmlym vapostmlym]' lookup psts_mlm2_mlym_1;
+  } psts_mlm2_mlym_27;
+
+lookup mlym_alternate_i useExtension {
+    lookupflag UseMarkFilteringSet [ivowelsignmlym iivowelsignmlym];
+    sub [machillumlym nnachillumlym nachillumlym rrachillumlym lachillumlym llachillumlym kachillumlym] [ivowelsignmlym iivowelsignmlym]' lookup psts_mlm2_mlym_1;
+    sub [ivowelsignmlym iivowelsignmlym yachillumlym ivowelsignaltmlym ivowelsignalt2mlym iivowelsignaltmlym iivowelsignalt2mlym] [ivowelsignmlym iivowelsignmlym]' lookup psts_mlm2_mlym_28;
+    sub narramlym [ivowelsignmlym iivowelsignmlym]' lookup psts_mlm2_mlym_1;
+} mlym_alternate_i;
+
+  lookup psts_mlm2_mlym_29 useExtension {
+  # GSUB lookup 34, type 15 (Context)
+    sub lvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_30;
+    sub lvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_30;
+    sub lvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_30;
+    sub lvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_30;
+    sub lvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_30;
+    sub lvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_30;
+    sub lvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_30;
+    sub lvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_30;
+    sub llvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_31;
+    sub llvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_31;
+    sub llvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_31;
+    sub llvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_31;
+    sub llvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_31;
+    sub llvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_31;
+    sub llvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_31;
+    sub llvocalicvowelsignaltmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_31;
+  } psts_mlm2_mlym_29;
+
+
+  lookup psts_mlm2_mlym_32 useExtension {
+  # GSUB lookup 35, type 15 (Context)
+    sub yapostaltmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_34;
+    sub yapostaltmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_34;
+    sub yapostaltmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_34;
+    sub yapostaltmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_34;
+    sub yapostaltmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_34;
+    sub yapostaltmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_34;
+    sub yapostaltmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_34;
+    sub yapostaltmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_34;
+    sub vapostaltmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_33;
+    sub vapostaltmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_35;
+    sub vapostaltmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_35;
+    sub vapostaltmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_35;
+    sub vapostaltmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_35;
+    sub vapostaltmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_35;
+    sub vapostaltmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_35;
+    sub vapostaltmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_35;
+  } psts_mlm2_mlym_32;
+
+
+  lookup psts_mlm2_mlym_36 useExtension {
+  # GSUB lookup 36, type 15 (Context)
+    sub yapostmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_37;
+    sub yapostmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_37;
+    sub yapostmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_37;
+    sub yapostmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_37;
+    sub yapostmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_37;
+    sub yapostmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_37;
+    sub yapostmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_37;
+    sub yapostmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_37;
+    sub vapostmlym' lookup psts_mlm2_mlym_8 candrabindumlym' lookup psts_mlm2_mlym_33;
+    sub vapostmlym' lookup psts_mlm2_mlym_9 uni0951' lookup psts_mlm2_mlym_33;
+    sub vapostmlym' lookup psts_mlm2_mlym_10 uni0952' lookup psts_mlm2_mlym_33;
+    sub vapostmlym' lookup psts_mlm2_mlym_11 uni1CDA' lookup psts_mlm2_mlym_33;
+    sub vapostmlym' lookup psts_mlm2_mlym_13 candrabindu_0951mlym' lookup psts_mlm2_mlym_33;
+    sub vapostmlym' lookup psts_mlm2_mlym_14 candrabindu_0952mlym' lookup psts_mlm2_mlym_33;
+    sub vapostmlym' lookup psts_mlm2_mlym_15 candrabindu_1CDAmlym' lookup psts_mlm2_mlym_33;
+    sub vapostmlym' lookup psts_mlm2_mlym_12 uni0D00' lookup psts_mlm2_mlym_33;
+  } psts_mlm2_mlym_36;
+
+
+  lookup psts_mlm2_mlym_38 useExtension {
+  # GSUB lookup 61, type 12 (Multiple)
+    sub candrabindu_0952mlym by candrabindumlym uni0952;
+  } psts_mlm2_mlym_38;
+
+  lookup mlym_psts_rlig_1;
+    language MAL ; # Malayalam
+
+  script mlym; # Malayalam
+  sub yamlym viramamlym yamlym by yayamlym;
+  sub yamlym yapostmlym by yayamlym;
+  sub lamlym viramamlym lamlym by lalamlym;
+  sub vamlym viramamlym vamlym by vavamlym;
+  sub vamlym vapostmlym by vavamlym;
+
+  lookup psts_mlym_2 useExtension {
+  # GSUB lookup 14, type 15 (Context)
+    lookupflag 512;
+    sub yapostmlym' lookup psts_mlym_3 yapostmlym' lookup psts_mlym_4;
+    sub vapostmlym' lookup psts_mlym_3 vapostmlym' lookup psts_mlym_4;
+  } psts_mlym_2;
+
+
+  lookup psts_mlym_5 useExtension {
+  # GSUB lookup 20, type 16 (Chaining Context)
+    lookupflag 512;
+    sub @mlym_psts' lookup psts_mlym_6 [lvocalicvowelsignmlym llvocalicvowelsignmlym];
+    sub narramlym [lvocalicvowelsignmlym llvocalicvowelsignmlym]' lookup psts_mlm2_mlym_1;
+  } psts_mlym_5;
+
+  lookup psts_mlm2_mlym_2;
+
+  lookup psts_mlym_7 useExtension {
+  # GSUB lookup 24, type 16 (Chaining Context)
+    lookupflag 512;
+    sub rapostmlym' lookup psts_mlm2_mlym_3 [llamlym llaprehalfmlym cachamlym ttattamlym malamlym llallamlym];
+    sub [llamlym llaprehalfmlym cachamlym ttattamlym malamlym llallamlym] rapostmlym' lookup psts_mlm2_mlym_3;
+  } psts_mlym_7;
+
+  lookupflag 0;
+  lookup psts_mlm2_mlym_4;
+  lookup psts_mlm2_mlym_6;
+  lookup psts_mlm2_mlym_7;
+  lookup psts_mlm2_mlym_18;
+  lookup psts_mlm2_mlym_27;
+  lookupflag 0;
+  lookup psts_mlm2_mlym_29;
+  lookup psts_mlm2_mlym_32;
+  lookup psts_mlm2_mlym_36;
+  lookup psts_mlm2_mlym_38;
+  lookup mlym_psts_rlig_1;
+    language MAL ; # Malayalam
+
+} psts;
+
+feature haln {
+    # GSUB feature: Halant Forms
+# Lookups: 1
+
+  script mlym; # Malayalam
+  sub nnamlym viramamlym uni200D by nnachillumlym;
+  sub namlym viramamlym uni200D by nachillumlym;
+  sub ramlym viramamlym uni200D by rrachillumlym;
+  sub lamlym viramamlym uni200D by lachillumlym;
+  sub llamlym viramamlym uni200D by llachillumlym;
+    language MAL ; # Malayalam
+
+} haln;
